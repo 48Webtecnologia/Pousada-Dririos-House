@@ -1,237 +1,284 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pousada Drírios | Hospedagem Moderna e Aconchegante</title>
-    <meta name="description" content="Descubra a Pousada Drírios. Um ambiente clean, moderno e leve para sua hospedagem. Reserve agora pelo WhatsApp e garanta seu conforto.">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="Favicon.png">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css?v=2">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pousada em Jaraguá do Sul SC | Pousada Drírios House</title>
+  <meta name="description" content="Pousada Drírios House em Jaraguá do Sul (SC): suítes aconchegantes, piscina com cascata no jardim e atendimento de casa. Consulte datas e valores pelo WhatsApp.">
+  <link rel="canonical" href="https://www.pousadadririos.com.br/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#22362B">
+  <link rel="icon" type="image/png" href="/Favicon.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Pousada Drírios House">
+  <meta property="og:url" content="https://www.pousadadririos.com.br/">
+  <meta property="og:title" content="Pousada Drírios House | Jaraguá do Sul, SC">
+  <meta property="og:description" content="Suítes aconchegantes, piscina com cascata no jardim e atendimento de casa em Jaraguá do Sul. Reserva pelo WhatsApp.">
+  <meta property="og:image" content="https://www.pousadadririos.com.br/img/og-pousada-dririos.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fachada com jardim e uma das suítes da Pousada Drírios House">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="/fontes/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fontes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/img/fachada-jardim.webp" imagesrcset="/img/fachada-jardim-720.webp 720w, /img/fachada-jardim.webp 1024w" imagesizes="(min-width: 900px) 50vw, 90vw" fetchpriority="high">
+  <link rel="stylesheet" href="/estilo.css?v=20261219">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LodgingBusiness", "LocalBusiness"],
+        "@id": "https://www.pousadadririos.com.br/#pousada",
+        "name": "Pousada Drírios House",
+        "alternateName": "Pousada DRIRIOS",
+        "url": "https://www.pousadadririos.com.br/",
+        "description": "Pousada familiar em Jaraguá do Sul, Santa Catarina, com suítes aconchegantes, piscina com cascata no jardim e atendimento próximo.",
+        "slogan": "Conforto e tranquilidade",
+        "logo": "https://www.pousadadririos.com.br/img/icone-512.png",
+        "image": [
+          "https://www.pousadadririos.com.br/img/og-pousada-dririos.jpg",
+          "https://www.pousadadririos.com.br/img/fachada-jardim.webp",
+          "https://www.pousadadririos.com.br/img/piscina-cascata-jardim.webp"
+        ],
+        "telephone": "+55-47-99766-7577",
+        "email": "contato@pousadadririos.com.br",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Jaraguá do Sul",
+          "addressRegion": "SC",
+          "postalCode": "89259-000",
+          "addressCountry": "BR"
+        },
+        "founder": { "@type": "Person", "name": "Marcia Leal" },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Piscina externa com cascata", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Jardim", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Ar-condicionado", "value": true }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/pousadadririoshouse/",
+          "https://www.facebook.com/share/1Er4xH2rdS/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.pousadadririos.com.br/#site",
+        "url": "https://www.pousadadririos.com.br/",
+        "name": "Pousada Drírios House",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://www.pousadadririos.com.br/#pousada" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Onde fica a Pousada Drírios House?", "acceptedAnswer": { "@type": "Answer", "text": "Em Jaraguá do Sul, no norte de Santa Catarina. A localização exata está no mapa do site e é enviada na confirmação da reserva." } },
+          { "@type": "Question", "name": "Como faço uma reserva?", "acceptedAnswer": { "@type": "Answer", "text": "Pelo WhatsApp (47) 99766-7577 ou pelo e-mail contato@pousadadririos.com.br. A pousada responde com as datas livres e os valores." } },
+          { "@type": "Question", "name": "Quais tipos de quarto existem?", "acceptedAnswer": { "@type": "Answer", "text": "Quarto Conforto, Suíte Standard, Suíte Superior e Suíte Master, cada um com decoração própria." } },
+          { "@type": "Question", "name": "A pousada tem piscina?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. A piscina fica no jardim, junto a uma cascata entre pedras e plantas." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-whats" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo-link">
-                <img src="Logo.png" alt="Pousada Drírios Logo" class="logo-img">
-                <div class="logo-text">
-                    <strong>Pousada Drírios</strong>
-                    <span>House</span>
-                </div>
-            </a>
-            <div class="nav-links">
-                <a href="#sobre">A Pousada</a>
-                <a href="#acomodacoes">Acomodações</a>
-                <a href="#localizacao">Localização</a>
-            </div>
-            <a href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." class="btn-primary desktop-btn" target="_blank">
-                <i class="fa-brands fa-whatsapp"></i> Reservar
-            </a>
-            <div class="mobile-menu-btn">
-                <i class="fa-solid fa-bars"></i>
-            </div>
-        </div>
-    </nav>
+  <header class="topo" id="topo">
+    <div class="topo__barra">
+      <a class="topo__marca" href="#inicio" aria-label="Pousada Drírios House, voltar ao início">
+        <img src="/img/logo-dririos-160.webp" width="160" height="160" alt="Logo da Pousada Drírios">
+        <span>Drírios <em>House</em></span>
+      </a>
+      <nav class="topo__menu" id="menu" aria-label="Seções do site">
+        <a href="#casa">A casa</a>
+        <a href="#quartos">Quartos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="botao botao--claro topo__reserva" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_topo">Reservar</a>
+      <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <header class="hero container grid-2-col align-center mt-4">
-        <div class="hero-content fade-up">
-            <span class="hero-subtitle"><i class="fa-solid fa-leaf"></i> Bem-vindo ao seu novo destino</span>
-            <h1>Seu <span class="text-highlight">refúgio de paz</span> e conforto.</h1>
-            <p>Design leve, ambiente acolhedor e a tranquilidade que você merece, tudo isso em um só lugar.</p>
-            
-            <div class="hero-actions mt-3">
-                <a href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." class="btn-primary btn-large" target="_blank">
-                    Ver Disponibilidade <i class="fa-solid fa-arrow-right btn-icon"></i>
-                </a>
-            </div>
-            
-            <div class="hero-social-proof mt-3">
-                <div class="avatars">
-                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Hóspede">
-                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Hóspede">
-                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Hóspede">
-                </div>
-                <div class="proof-text">
-                    <div class="stars">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <span>Amada por nossos hóspedes</span>
-                </div>
-            </div>
+  <main id="conteudo">
+    <section class="abertura" id="inicio">
+      <div class="abertura__texto">
+        <p class="abertura__lugar">Jaraguá do Sul, Santa Catarina</p>
+        <h1>Pousada em Jaraguá do Sul com jeito de casa</h1>
+        <p class="abertura__apoio">Suítes aconchegantes, jardim com piscina e cascata, e quem recebe você cuida de cada detalhe. Conforto e tranquilidade, como diz a nossa marca.</p>
+        <div class="abertura__acoes">
+          <a class="botao botao--ouro" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_abertura"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg>Ver datas no WhatsApp</a>
+          <a class="botao botao--linha-clara" href="#quartos">Conhecer os quartos</a>
         </div>
-        <div class="hero-image-wrapper fade-up delay-1">
-            <div class="hero-image-decoration"></div>
-            <img src="Imagens/472940842.jpg" alt="Exterior da Pousada Drírios" class="rounded-image hero-img-main relative-z">
-            
-            <!-- Floating Badge -->
-            <div class="floating-badge fade-up delay-2">
-                <div class="badge-icon"><i class="fa-solid fa-location-dot"></i></div>
-                <div class="badge-text">
-                    <strong>Paz e Natureza</strong>
-                    <span>Localização Privilegiada</span>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- Sobre Section -->
-    <section id="sobre" class="section">
-        <div class="container grid-2-col align-center">
-            <div class="text-content fade-up">
-                <span class="section-tag">A Experiência</span>
-                <h2>Simplicidade e aconchego em cada detalhe.</h2>
-                <p>Na Pousada Drírios, acreditamos que o verdadeiro luxo está na simplicidade e no conforto. Nosso espaço foi pensado para oferecer uma atmosfera clean e acolhedora, com tons naturais que convidam ao relaxamento.</p>
-                <p>Ideal para quem busca descanso, com um atendimento próximo e focado no seu bem-estar.</p>
-            </div>
-            <div class="image-content fade-up delay-1">
-                <img src="Imagens/390823986.jpg" alt="Piscina e cascata da pousada" class="rounded-image">
-            </div>
-        </div>
+      </div>
+      <figure class="abertura__janela">
+        <img src="/img/fachada-jardim.webp" srcset="/img/fachada-jardim-720.webp 720w, /img/fachada-jardim.webp 1024w" sizes="(min-width: 900px) 50vw, 90vw" width="1024" height="576" fetchpriority="high" alt="Fachada da Pousada Drírios com portas de madeira, palmeiras e jardim com grama">
+      </figure>
+      <a class="abertura__descer" href="#casa" aria-label="Descer para conhecer a casa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v15m0 0-6-6m6 6 6-6"/></svg></a>
     </section>
 
-    <!-- Acomodações Section -->
-    <section id="acomodacoes" class="section bg-sand">
-        <div class="container">
-            <div class="section-header text-center fade-up">
-                <span class="section-tag">Nossos Quartos</span>
-                <h2>Conforto essencial</h2>
-            </div>
-            <div class="grid-2-col mt-4">
-                <!-- Quarto 1 -->
-                <div class="room-card fade-up">
-                    <div class="room-image">
-                        <img src="Imagens/635574809.jpg" alt="Quarto Conforto">
-                    </div>
-                    <div class="room-info">
-                        <h3>Quarto Conforto</h3>
-                        <p>Ambiente claro e arejado, ampla janela, ar condicionado e Wi-Fi de alta velocidade.</p>
-                    </div>
-                </div>
-                <!-- Quarto 2 -->
-                <div class="room-card fade-up delay-1">
-                    <div class="room-image">
-                        <img src="Imagens/635576124.jpg" alt="Suíte Superior">
-                    </div>
-                    <div class="room-info">
-                        <h3>Suíte Superior</h3>
-                        <p>Decoração romântica e aconchegante, piso de madeira e espelhos amplos para máximo conforto.</p>
-                    </div>
-                </div>
-                <!-- Quarto 3 -->
-                <div class="room-card fade-up">
-                    <div class="room-image">
-                        <img src="Imagens/868583209.jpg" alt="Suíte Master">
-                    </div>
-                    <div class="room-info">
-                        <h3>Suíte Master</h3>
-                        <p>Detalhes florais, iluminação intimista e mimos especiais perfeitos para casais.</p>
-                    </div>
-                </div>
-                <!-- Quarto 4 -->
-                <div class="room-card fade-up delay-1">
-                    <div class="room-image">
-                        <img src="Imagens/635582889.jpg" alt="Suíte Standard">
-                    </div>
-                    <div class="room-info">
-                        <h3>Suíte Standard</h3>
-                        <p>Mobiliário em madeira, detalhes em tons de azul e ambiente perfeitamente tranquilo.</p>
-                    </div>
-                </div>
-            </div>
-            <div class="text-center mt-4 fade-up">
-                <a href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." class="btn-outline" target="_blank">Consultar Valores</a>
-            </div>
+    <section class="casa" id="casa">
+      <div class="envoltorio casa__grade">
+        <div class="casa__texto">
+          <h2>Um sonho que virou casa para viajantes</h2>
+          <p>A Drírios nasceu do sonho da Marcia Leal: receber quem passa por Jaraguá do Sul como se fosse alguém da família. O atendimento é próximo, o ambiente é tranquilo e cada quarto tem a sua personalidade.</p>
+          <p>Aqui o luxo é o simples bem feito: cama arrumada com capricho, um jardim para respirar e alguém que conhece a cidade para indicar o caminho.</p>
+          <ul class="casa__pontos">
+            <li><strong>Jardim com piscina</strong> e cascata entre pedras e plantas</li>
+            <li><strong>Quatro tipos de quarto</strong>, do Conforto à Suíte Master</li>
+            <li><strong>Reserva direta</strong> com a pousada, pelo WhatsApp</li>
+          </ul>
         </div>
+        <figure class="casa__foto arco">
+          <img src="/img/piscina-cascata-jardim.webp" width="1024" height="473" loading="lazy" decoding="async" alt="Piscina azul da pousada ao lado de uma cascata entre pedras, palmeiras e plantas">
+        </figure>
+      </div>
     </section>
 
-    <!-- Localização e Google Section -->
-    <section id="localizacao" class="section">
-        <div class="container grid-2-col">
-            <div class="text-content fade-up">
-                <span class="section-tag">Onde Estamos</span>
-                <h2>Fácil acesso, tranquilidade garantida.</h2>
-                <p>Nossa localização oferece a praticidade que você precisa com a paz que você busca. Estamos bem avaliados por nossos hóspedes no Google, refletindo nosso compromisso com uma hospedagem de qualidade.</p>
-                <div class="google-rating mt-2">
-                    <div class="stars">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                    <span><strong>4.9/5</strong> no Google Avaliações</span>
-                </div>
-            </div>
-            <div class="image-content map-placeholder fade-up delay-1">
-                <iframe src="https://maps.google.com/maps?q=Pousada%20Dr%C3%ADrios%20House&t=&z=15&ie=UTF8&iwloc=&output=embed" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-        </div>
+    <section class="quartos" id="quartos">
+      <div class="envoltorio">
+        <header class="cabeca">
+          <h2>Quartos e suítes</h2>
+          <p>Cada quarto tem decoração própria. Pergunte no WhatsApp qual está livre nas suas datas.</p>
+        </header>
+      </div>
+      <ul class="quartos__lista" id="lista-quartos">
+        <li class="quarto">
+          <figure class="quarto__foto"><img src="/img/quarto-conforto.webp" width="585" height="768" loading="lazy" decoding="async" alt="Quarto Conforto com cama de casal, paredes verde-água e janela ampla com cortinas"></figure>
+          <div class="quarto__texto">
+            <p class="quarto__numero">01</p>
+            <h3>Quarto Conforto</h3>
+            <p>Ambiente claro e arejado, com janela ampla, ar-condicionado e Wi-Fi.</p>
+          </div>
+        </li>
+        <li class="quarto">
+          <figure class="quarto__foto"><img src="/img/suite-standard.webp" width="432" height="768" loading="lazy" decoding="async" alt="Suíte Standard com cabeceira de madeira, roupa de cama listrada e almofadas azuis"></figure>
+          <div class="quarto__texto">
+            <p class="quarto__numero">02</p>
+            <h3>Suíte Standard</h3>
+            <p>Mobiliário em madeira, detalhes em tons de azul e um ambiente bem tranquilo.</p>
+          </div>
+        </li>
+        <li class="quarto">
+          <figure class="quarto__foto"><img src="/img/suite-superior.webp" width="576" height="768" loading="lazy" decoding="async" alt="Suíte Superior com piso de madeira, tapete, espelho amplo e luz suave"></figure>
+          <div class="quarto__texto">
+            <p class="quarto__numero">03</p>
+            <h3>Suíte Superior</h3>
+            <p>Decoração romântica e aconchegante, piso de madeira e espelhos amplos.</p>
+          </div>
+        </li>
+        <li class="quarto">
+          <figure class="quarto__foto"><img src="/img/suite-master.webp" width="576" height="768" loading="lazy" decoding="async" alt="Suíte Master com iluminação amarela, toalhas dobradas sobre a cama e espelho"></figure>
+          <div class="quarto__texto">
+            <p class="quarto__numero">04</p>
+            <h3>Suíte Master</h3>
+            <p>Detalhes florais, iluminação intimista e mimos especiais, perfeita para casais.</p>
+          </div>
+        </li>
+      </ul>
+      <div class="quartos__barra" aria-hidden="true"><span></span></div>
+      <div class="envoltorio quartos__acao">
+        <a class="botao botao--mata" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20valores%20dos%20quartos%20da%20Pousada%20Dr%C3%ADrios." target="_blank" rel="noopener" data-evento="whatsapp_quartos">Consultar valores dos quartos</a>
+      </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="section cta-section">
-        <div class="container grid-2-col align-center">
-            <div class="image-content fade-up">
-                <img src="Imagens/635576120.jpg" alt="Detalhes e mimos da pousada" class="rounded-image">
-            </div>
-            <div class="text-content fade-up delay-1">
-                <h2>Pronto para relaxar?</h2>
-                <p>Fale conosco diretamente pelo WhatsApp para um atendimento rápido e tire todas as suas dúvidas sobre nossos serviços e mimos exclusivos.</p>
-                <a href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." class="btn-primary btn-large mt-3" target="_blank">
-                    <i class="fa-brands fa-whatsapp"></i> Iniciar Conversa
-                </a>
-            </div>
-        </div>
+    <section class="detalhe">
+      <div class="envoltorio detalhe__grade">
+        <figure class="detalhe__foto arco"><img src="/img/detalhe-cristais.webp" width="582" height="768" loading="lazy" decoding="async" alt="Jogo de taças e garrafa de cristal sobre bandeja espelhada em um dos quartos"></figure>
+        <blockquote class="detalhe__frase">
+          <p>Cada hóspede se transforma em parte da família.</p>
+          <cite>Reportagem do site Sopa Cultural sobre a Drírios, setembro de 2025.</cite>
+        </blockquote>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container grid-3-col">
-            <div class="footer-brand">
-                <a href="#" class="logo-link" style="margin-bottom: 1rem;">
-                    <img src="Logo.png" alt="Pousada Drírios Logo" class="footer-logo" style="margin-bottom: 0;">
-                    <div class="logo-text">
-                        <strong>Pousada Drírios</strong>
-                        <span>House</span>
-                    </div>
-                </a>
-                <p class="mt-2">Hospedagem moderna, leve e aconchegante.</p>
-            </div>
-            <div class="footer-contact">
-                <h4>Contato</h4>
-                <p><i class="fa-brands fa-whatsapp"></i> (47) 99766-7577</p>
-                <p><i class="fa-regular fa-envelope"></i> contato@pousadadririos.com.br</p>
-            </div>
-            <div class="footer-social">
-                <h4>Redes Sociais</h4>
-                <a href="https://www.instagram.com/pousadadririoshouse/" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
-                <a href="https://www.facebook.com/share/1Er4xH2rdS/" target="_blank"><i class="fa-brands fa-facebook"></i> Facebook</a>
-            </div>
+    <section class="lugar" id="localizacao">
+      <div class="envoltorio lugar__grade">
+        <div class="lugar__texto">
+          <h2>Em Jaraguá do Sul, no norte catarinense</h2>
+          <p>Uma cidade organizada, cercada de verde e com forte herança alemã e italiana. A pousada fica em região tranquila, boa para quem vem a trabalho ou a passeio.</p>
+          <p>A localização exata aparece no mapa e é enviada junto com a confirmação da reserva.</p>
+          <a class="botao botao--mata" href="https://www.google.com/maps/search/?api=1&amp;query=Pousada%20Dr%C3%ADrios%20House%20Jaragu%C3%A1%20do%20Sul" target="_blank" rel="noopener">Abrir no Google Maps</a>
         </div>
-        <div class="container footer-bottom">
-            <p>&copy; 2022 Pousada Drírios. Todos os direitos reservados.</p>
+        <div class="lugar__mapa">
+          <iframe title="Mapa da Pousada Drírios House em Jaraguá do Sul" src="https://maps.google.com/maps?q=Pousada%20Dr%C3%ADrios%20House&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
-    </footer>
+      </div>
+    </section>
 
-    <!-- Floating WhatsApp -->
-    <a href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." class="floating-wa" target="_blank" aria-label="Fale conosco no WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
+    <section class="reserva" id="reserva">
+      <div class="envoltorio reserva__caixa">
+        <img class="reserva__logo" src="/img/logo-dririos-320.webp" width="160" height="160" loading="lazy" alt="Logo da Pousada Drírios, conforto e tranquilidade">
+        <h2>Vamos combinar a sua estadia?</h2>
+        <p>Mande as datas e quantas pessoas vêm. A pousada responde com os quartos livres e os valores.</p>
+        <div class="reserva__acoes">
+          <a class="botao botao--ouro botao--grande" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_reserva"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg><span class="rotulo-fone">WhatsApp <span class="fone">(47)&nbsp;99766&#8209;7577</span></span></a>
+          <a class="botao botao--linha-clara" href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="duvidas" id="duvidas">
+      <div class="envoltorio envoltorio--estreito">
+        <h2>Dúvidas frequentes</h2>
+        <details>
+          <summary>Onde fica a Pousada Drírios House?</summary>
+          <p>Em Jaraguá do Sul, no norte de Santa Catarina. A localização exata está no mapa acima e é enviada na confirmação da reserva.</p>
+        </details>
+        <details>
+          <summary>Como faço uma reserva?</summary>
+          <p>Pelo WhatsApp <a href="https://wa.me/5547997667577" target="_blank" rel="noopener"><span class="fone">(47)&nbsp;99766&#8209;7577</span></a> ou pelo e-mail <a href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a>. A pousada responde com as datas livres e os valores.</p>
+        </details>
+        <details>
+          <summary>Quais tipos de quarto existem?</summary>
+          <p>Quarto Conforto, Suíte Standard, Suíte Superior e Suíte Master, cada um com decoração própria.</p>
+        </details>
+        <details>
+          <summary>A pousada tem piscina?</summary>
+          <p>Sim. A piscina fica no jardim, junto a uma cascata entre pedras e plantas.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="envoltorio rodape__grade">
+      <div>
+        <img src="/img/logo-dririos-160.webp" width="88" height="88" loading="lazy" alt="Logo da Pousada Drírios">
+        <p>Conforto e tranquilidade em Jaraguá do Sul, Santa Catarina.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h2>Navegação</h2>
+        <a href="#casa">A casa</a>
+        <a href="#quartos">Quartos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <a href="https://wa.me/5547997667577" target="_blank" rel="noopener">WhatsApp <span class="fone">(47)&nbsp;99766&#8209;7577</span></a>
+        <a href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a>
+        <a href="https://www.instagram.com/pousadadririoshouse/" target="_blank" rel="noopener">Instagram @pousadadririoshouse</a>
+        <a href="https://www.facebook.com/share/1Er4xH2rdS/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <div class="envoltorio rodape__base">
+      <p>© 2026 Pousada Drírios House</p>
+      <p class="rodape__credito">Desenvolvido pela <a href="https://www.48web.com.br/desenvolvimento-de-sites/" target="_blank" rel="noopener">48 Web Tecnologia</a></p>
+    </div>
+  </footer>
+
+  <a class="whats-fixo" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp" data-evento="whatsapp_fixo"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg><span>Reservar</span></a>
+
+  <script src="/app.js?v=20261219" defer></script>
 </body>
 </html>
