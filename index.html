@@ -26,7 +26,7 @@
   <link rel="preload" href="/fontes/young-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fontes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/img/fachada-jardim.webp" imagesrcset="/img/fachada-jardim-720.webp 720w, /img/fachada-jardim.webp 1024w" imagesizes="(min-width: 900px) 50vw, 90vw" fetchpriority="high">
-  <link rel="stylesheet" href="/estilo.css?v=20261219">
+  <link rel="stylesheet" href="/estilo.css?v=20261220b">
 
   <script type="application/ld+json">
   {
@@ -114,14 +114,14 @@
       <div class="abertura__texto">
         <p class="abertura__lugar">Jaraguá do Sul, Santa Catarina</p>
         <h1>Pousada em Jaraguá do Sul com jeito de casa</h1>
-        <p class="abertura__apoio">Suítes aconchegantes, jardim com piscina e cascata, e quem recebe você cuida de cada detalhe. Conforto e tranquilidade, como diz a nossa marca.</p>
+        <p class="abertura__apoio">Suítes aconchegantes, jardim com piscina e cascata, e reserva direto com a pousada.</p>
         <div class="abertura__acoes">
           <a class="botao botao--ouro" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_abertura"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg>Ver datas no WhatsApp</a>
-          <a class="botao botao--linha-clara" href="#quartos">Conhecer os quartos</a>
+          <a class="botao botao--linha-clara" href="#quartos">Ver os quartos</a>
         </div>
       </div>
       <figure class="abertura__janela">
-        <img src="/img/fachada-jardim.webp" srcset="/img/fachada-jardim-720.webp 720w, /img/fachada-jardim.webp 1024w" sizes="(min-width: 900px) 50vw, 90vw" width="1024" height="576" fetchpriority="high" alt="Fachada da Pousada Drírios com portas de madeira, palmeiras e jardim com grama">
+        <img src="/img/fachada-jardim.webp" srcset="/img/fachada-jardim-720.webp 720w, /img/fachada-jardim.webp 1024w" sizes="(min-width: 900px) 50vw, 90vw" width="1024" height="576" fetchpriority="high" data-viva="/img/viva/fachada-jardim.mp4" alt="Fachada da Pousada Drírios com portas de madeira, palmeiras e jardim com grama">
       </figure>
       <a class="abertura__descer" href="#casa" aria-label="Descer para conhecer a casa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v15m0 0-6-6m6 6 6-6"/></svg></a>
     </section>
@@ -130,8 +130,7 @@
       <div class="envoltorio casa__grade">
         <div class="casa__texto">
           <h2>Um sonho que virou casa para viajantes</h2>
-          <p>A Drírios nasceu do sonho da Marcia Leal: receber quem passa por Jaraguá do Sul como se fosse alguém da família. O atendimento é próximo, o ambiente é tranquilo e cada quarto tem a sua personalidade.</p>
-          <p>Aqui o luxo é o simples bem feito: cama arrumada com capricho, um jardim para respirar e alguém que conhece a cidade para indicar o caminho.</p>
+          <p>A Drírios nasceu do sonho da Marcia Leal: receber quem passa por Jaraguá do Sul como se fosse alguém da família.</p>
           <ul class="casa__pontos">
             <li><strong>Jardim com piscina</strong> e cascata entre pedras e plantas</li>
             <li><strong>Quatro tipos de quarto</strong>, do Conforto à Suíte Master</li>
@@ -139,7 +138,7 @@
           </ul>
         </div>
         <figure class="casa__foto arco">
-          <img src="/img/piscina-cascata-jardim.webp" width="1024" height="473" loading="lazy" decoding="async" alt="Piscina azul da pousada ao lado de uma cascata entre pedras, palmeiras e plantas">
+          <img src="/img/piscina-cascata-jardim.webp" width="1024" height="473" loading="lazy" decoding="async" data-viva="/img/viva/piscina-cascata.mp4" alt="Piscina azul da pousada ao lado de uma cascata entre pedras, palmeiras e plantas">
         </figure>
       </div>
     </section>
@@ -147,48 +146,62 @@
     <section class="quartos" id="quartos">
       <div class="envoltorio">
         <header class="cabeca">
-          <h2>Quartos e suítes</h2>
-          <p>Cada quarto tem decoração própria. Pergunte no WhatsApp qual está livre nas suas datas.</p>
+          <h2>Abra a janela do seu quarto</h2>
+          <p>Quatro quartos e suítes, cada um com a sua decoração.</p>
         </header>
+        <div class="janelinhas" role="group" aria-label="Escolher quarto" hidden>
+          <button type="button" data-ir="0"><img src="/img/quarto-conforto-480.webp" width="64" height="76" loading="lazy" alt=""><span>Conforto</span></button>
+          <button type="button" data-ir="1"><img src="/img/suite-standard-480.webp" width="64" height="76" loading="lazy" alt=""><span>Standard</span></button>
+          <button type="button" data-ir="2"><img src="/img/suite-superior-480.webp" width="64" height="76" loading="lazy" alt=""><span>Superior</span></button>
+          <button type="button" data-ir="3"><img src="/img/suite-master-480.webp" width="64" height="76" loading="lazy" alt=""><span>Master</span></button>
+        </div>
       </div>
       <ul class="quartos__lista" id="lista-quartos">
-        <li class="quarto">
+        <li class="quarto aberto" id="conforto">
           <figure class="quarto__foto"><img src="/img/quarto-conforto.webp" width="585" height="768" loading="lazy" decoding="async" alt="Quarto Conforto com cama de casal, paredes verde-água e janela ampla com cortinas"></figure>
+          <button type="button" class="quarto__abrir" aria-expanded="true" aria-label="Abrir Quarto Conforto"></button>
           <div class="quarto__texto">
-            <p class="quarto__numero">01</p>
             <h3>Quarto Conforto</h3>
-            <p>Ambiente claro e arejado, com janela ampla, ar-condicionado e Wi-Fi.</p>
+            <div class="quarto__mais">
+              <p>Claro e arejado, com janela ampla, ar&#8209;condicionado e Wi&#8209;Fi.</p>
+              <a class="botao botao--ouro" href="#reserva" data-quero="Quarto Conforto">Quero este</a>
+            </div>
           </div>
         </li>
-        <li class="quarto">
+        <li class="quarto" id="standard">
           <figure class="quarto__foto"><img src="/img/suite-standard.webp" width="432" height="768" loading="lazy" decoding="async" alt="Suíte Standard com cabeceira de madeira, roupa de cama listrada e almofadas azuis"></figure>
+          <button type="button" class="quarto__abrir" aria-expanded="false" aria-label="Abrir Suíte Standard"></button>
           <div class="quarto__texto">
-            <p class="quarto__numero">02</p>
             <h3>Suíte Standard</h3>
-            <p>Mobiliário em madeira, detalhes em tons de azul e um ambiente bem tranquilo.</p>
+            <div class="quarto__mais">
+              <p>Móveis de madeira, tons de azul e muita calma.</p>
+              <a class="botao botao--ouro" href="#reserva" data-quero="Suíte Standard">Quero este</a>
+            </div>
           </div>
         </li>
-        <li class="quarto">
+        <li class="quarto" id="superior">
           <figure class="quarto__foto"><img src="/img/suite-superior.webp" width="576" height="768" loading="lazy" decoding="async" alt="Suíte Superior com piso de madeira, tapete, espelho amplo e luz suave"></figure>
+          <button type="button" class="quarto__abrir" aria-expanded="false" aria-label="Abrir Suíte Superior"></button>
           <div class="quarto__texto">
-            <p class="quarto__numero">03</p>
             <h3>Suíte Superior</h3>
-            <p>Decoração romântica e aconchegante, piso de madeira e espelhos amplos.</p>
+            <div class="quarto__mais">
+              <p>Piso de madeira, espelho amplo e clima romântico.</p>
+              <a class="botao botao--ouro" href="#reserva" data-quero="Suíte Superior">Quero este</a>
+            </div>
           </div>
         </li>
-        <li class="quarto">
+        <li class="quarto" id="master">
           <figure class="quarto__foto"><img src="/img/suite-master.webp" width="576" height="768" loading="lazy" decoding="async" alt="Suíte Master com iluminação amarela, toalhas dobradas sobre a cama e espelho"></figure>
+          <button type="button" class="quarto__abrir" aria-expanded="false" aria-label="Abrir Suíte Master"></button>
           <div class="quarto__texto">
-            <p class="quarto__numero">04</p>
             <h3>Suíte Master</h3>
-            <p>Detalhes florais, iluminação intimista e mimos especiais, perfeita para casais.</p>
+            <div class="quarto__mais">
+              <p>Luz intimista, detalhes florais e mimos para casais.</p>
+              <a class="botao botao--ouro" href="#reserva" data-quero="Suíte Master">Quero este</a>
+            </div>
           </div>
         </li>
       </ul>
-      <div class="quartos__barra" aria-hidden="true"><span></span></div>
-      <div class="envoltorio quartos__acao">
-        <a class="botao botao--mata" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Gostaria%20de%20consultar%20valores%20dos%20quartos%20da%20Pousada%20Dr%C3%ADrios." target="_blank" rel="noopener" data-evento="whatsapp_quartos">Consultar valores dos quartos</a>
-      </div>
     </section>
 
     <section class="detalhe">
@@ -205,8 +218,8 @@
       <div class="envoltorio lugar__grade">
         <div class="lugar__texto">
           <h2>Em Jaraguá do Sul, no norte catarinense</h2>
-          <p>Uma cidade organizada, cercada de verde e com forte herança alemã e italiana. A pousada fica em região tranquila, boa para quem vem a trabalho ou a passeio.</p>
-          <p>A localização exata aparece no mapa e é enviada junto com a confirmação da reserva.</p>
+          <p>Região tranquila, cercada de verde, boa para quem vem a trabalho ou a passeio.</p>
+          <p>O endereço exato vai junto com a confirmação da reserva.</p>
           <a class="botao botao--mata" href="https://www.google.com/maps/search/?api=1&amp;query=Pousada%20Dr%C3%ADrios%20House%20Jaragu%C3%A1%20do%20Sul" target="_blank" rel="noopener">Abrir no Google Maps</a>
         </div>
         <div class="lugar__mapa">
@@ -217,13 +230,37 @@
 
     <section class="reserva" id="reserva">
       <div class="envoltorio reserva__caixa">
-        <img class="reserva__logo" src="/img/logo-dririos-320.webp" width="160" height="160" loading="lazy" alt="Logo da Pousada Drírios, conforto e tranquilidade">
-        <h2>Vamos combinar a sua estadia?</h2>
-        <p>Mande as datas e quantas pessoas vêm. A pousada responde com os quartos livres e os valores.</p>
+        <h2>Separe a sua chave</h2>
+        <p class="reserva__apoio">Escolha quarto e datas. A pousada responde com o que está livre e os valores.</p>
+        <form class="chave" id="chave" hidden>
+          <div class="chave__campos">
+            <fieldset class="chave__quartos"><legend>Quarto</legend>
+              <label><input type="radio" name="quarto" value="" checked><span>Não sei</span></label>
+              <label><input type="radio" name="quarto" value="Quarto Conforto"><span>Conforto</span></label>
+              <label><input type="radio" name="quarto" value="Suíte Standard"><span>Standard</span></label>
+              <label><input type="radio" name="quarto" value="Suíte Superior"><span>Superior</span></label>
+              <label><input type="radio" name="quarto" value="Suíte Master"><span>Master</span></label>
+            </fieldset>
+            <div class="chave__datas">
+              <label>Chegada<input type="date" name="chegada"></label>
+              <label>Saída<input type="date" name="saida"></label>
+            </div>
+            <div class="conta" role="group" aria-label="Hóspedes"><span>Hóspedes</span><button type="button" data-soma="-1" aria-label="Menos hóspedes">−</button><output data-conta="hospedes" data-min="1" data-max="12">2</output><button type="button" data-soma="1" aria-label="Mais hóspedes">+</button></div>
+          </div>
+          <div class="chave__gancho" aria-hidden="true">
+            <div class="chaveiro">
+              <img src="/img/logo-dririos-320.webp" width="160" height="160" loading="lazy" alt="">
+              <strong id="chave-quarto"></strong>
+              <span id="chave-datas"></span>
+              <span id="chave-gente"></span>
+            </div>
+          </div>
+        </form>
+        <p class="so-leitor" id="chave-aviso" aria-live="polite"></p>
         <div class="reserva__acoes">
-          <a class="botao botao--ouro botao--grande" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_reserva"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg><span class="rotulo-fone">WhatsApp <span class="fone">(47)&nbsp;99766&#8209;7577</span></span></a>
-          <a class="botao botao--linha-clara" href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a>
+          <a class="botao botao--ouro botao--grande" id="enviar" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" data-evento="whatsapp_reserva"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg><span class="rotulo-fone">Pedir pelo WhatsApp</span></a>
         </div>
+        <p class="reserva__fone"><span class="fone">(47)&nbsp;99766&#8209;7577</span> <a href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a></p>
       </div>
     </section>
 
@@ -265,7 +302,7 @@
       </nav>
       <div>
         <h2>Contato</h2>
-        <a href="https://wa.me/5547997667577" target="_blank" rel="noopener">WhatsApp <span class="fone">(47)&nbsp;99766&#8209;7577</span></a>
+        <a href="https://wa.me/5547997667577" target="_blank" rel="noopener">WhatsApp&nbsp;<span class="fone">(47)&nbsp;99766&#8209;7577</span></a>
         <a href="mailto:contato@pousadadririos.com.br">contato@pousadadririos.com.br</a>
         <a href="https://www.instagram.com/pousadadririoshouse/" target="_blank" rel="noopener">Instagram @pousadadririoshouse</a>
         <a href="https://www.facebook.com/share/1Er4xH2rdS/" target="_blank" rel="noopener">Facebook</a>
@@ -279,6 +316,6 @@
 
   <a class="whats-fixo" href="https://wa.me/5547997667577?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20sobre%20reservas%20e%20disponibilidade." target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp" data-evento="whatsapp_fixo"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whats"/></svg><span>Reservar</span></a>
 
-  <script src="/app.js?v=20261219" defer></script>
+  <script src="/app.js?v=20261220b" defer></script>
 </body>
 </html>
